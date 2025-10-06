@@ -1,0 +1,63 @@
+Advanced Machine Learning for Data Analysts
+
+🔹 Lesson 1: Model Evaluation Metrics
+========================================
+Summary:
+Metrics help determine how well your ML model performs.
+Regression: MSE, RMSE, R²
+Classification: Accuracy, Precision, Recall, F1-score, ROC-AUC
+
+Example:
+In fraud detection, accuracy isn’t enough — focus on Precision & Recall to reduce false positives.
+
+
+🔹 Lesson 2: Hyperparameter Tuning
+========================================
+Summary:
+Optimizing hyperparameters improves model accuracy and stability.
+GridSearchCV – tries all combinations
+RandomizedSearchCV – samples random parameter sets
+Bayesian Optimization – learns which areas to search
+
+Example:
+In a Decision Tree, tuning max_depth and min_samples_split can improve accuracy by 10–15%.
+
+
+🔹 Lesson 3: Feature Selection Techniques
+==========================================
+Summary:
+Selecting the right features avoids overfitting and improves model efficiency.
+Filter methods: Correlation, Chi-Square
+Wrapper methods: RFE (Recursive Feature Elimination)
+Embedded methods: Lasso, Decision Tree feature importances
+
+Example:
+Dropping low-importance features improved churn model F1-score from 0.74 → 0.82.
+
+
+🔹 Lesson 4: Ensemble Learning
+===================================
+Summary:
+Combining multiple models leads to better accuracy.
+Bagging: Random Forest
+Boosting: XGBoost, LightGBM
+Stacking: Combines models’ predictions as new features
+
+Example:
+XGBoost outperformed standalone Logistic Regression by 12% higher accuracy on a loan default dataset.
+
+
+🔹 Lesson 5: Case Study – Customer Spend Prediction
+=====================================================
+Summary:
+Goal: Predict how much customers will spend based on demographics, browsing, and purchase history.
+Steps:
+-------
+Feature selection using correlation + RFE
+Model training (Random Forest, XGBoost)
+Hyperparameter tuning (GridSearchCV)
+Evaluate with RMSE and R²
+
+Example:
+Predicted customer spend with 89% accuracy, helping an eCommerce brand optimize marketing.
+
